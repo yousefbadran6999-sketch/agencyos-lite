@@ -1,0 +1,12 @@
+﻿{
+  "name": "xzare-agencyos",
+  "owner": { "name": "XZARE", "url": "https://yousefcraft6.gumroad.com/" },
+  "plugins": [
+    {
+      "name": "agencyos-lite",
+      "source": ".",
+      "description": "Free local-first marketing starter plugin for Claude Code (EN/AR) with 7-Day Content Sprint.",
+      "version": "1.0.0"
+    }
+  ]
+}

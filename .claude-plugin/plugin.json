@@ -1,0 +1,19 @@
+{
+  "name": "agencyos-lite",
+  "displayName": "AgencyOS Lite (Free Edition)",
+  "version": "1.0.0",
+  "description": "Free local-first marketing starter plugin for Claude Code — 2 specialist agents, 3 core skills, 1 complete Brand + 7-Day Content Sprint workflow, 3 templates, and EN/AR support.",
+  "author": {
+    "name": "AgencyOS"
+  },
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "brand",
+    "content",
+    "claude-code",
+    "free",
+    "bilingual",
+    "arabic"
+  ]
+}

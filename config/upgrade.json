@@ -1,0 +1,9 @@
+﻿{
+  "upgradeProduct": "AgencyOS Starter",
+  "version": "1.0.0",
+  "priceUSD": 29,
+  "billing": "one-time",
+  "purchaseUrl": "https://yousefcraft6.gumroad.com/",
+  "storefront": "https://yousefcraft6.gumroad.com/",
+  "customSetupServiceUSD": "250-400"
+}
