@@ -37,3 +37,12 @@ Purchase link configuration: `config/upgrade.json`.
 - **AgencyOS Starter (\ one-time)** — 10 agents, 20 skills, 5 full workflows, 30 templates, deterministic PreToolUse safety gate (**22/22 automated security & workflow tests passing**).
 - **Official Gumroad Storefront & Business Kits**: https://yousefcraft6.gumroad.com/
 - **Need custom AI workflow automation or agency setup (\–\ fixed scope)?** Open an issue or reach out via our storefront.
+
+---
+
+## Custom Engineering, AI Automation & Commercial Services
+
+Built by **XZARE (Yousef Badran)**. Need custom software systems, bilingual (EN/AR) AI workflow automation, or commercial SaaS video production?
+
+- **XZARE Corporate Website & Project Intake:** https://yousefbadran6999-sketch.github.io/xzare-services/
+- **Digital Products Storefront (9 Live Kits):** https://yousefcraft6.gumroad.com/
