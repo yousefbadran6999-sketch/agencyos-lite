@@ -34,9 +34,9 @@ Purchase link configuration: `config/upgrade.json`.
 ```
 
 ## Upgrade & Official Storefront
-- **AgencyOS Starter (\ one-time)** — 10 agents, 20 skills, 5 full workflows, 30 templates, deterministic PreToolUse safety gate (**22/22 automated security & workflow tests passing**).
+- **AgencyOS Starter ($29 one-time)** — 10 agents, 20 skills, 5 full workflows, 30 templates, deterministic PreToolUse safety gate (**22/22 automated security & workflow tests passing**).
 - **Official Gumroad Storefront & Business Kits**: https://yousefcraft6.gumroad.com/
-- **Need custom AI workflow automation or agency setup (\–\ fixed scope)?** Open an issue or reach out via our storefront.
+- **Need custom AI workflow automation or agency setup ($250–$400 fixed scope)?** Open an issue or reach out via our storefront.
 
 ---
 
