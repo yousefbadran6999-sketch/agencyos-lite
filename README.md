@@ -44,5 +44,5 @@ Purchase link configuration: `config/upgrade.json`.
 
 Built by **XZARE (Yousef Badran)**. Need custom software systems, bilingual (EN/AR) AI workflow automation, or commercial SaaS video production?
 
-- **XZARE Corporate Website & Project Intake:** https://yousefbadran6999-sketch.github.io/xzare-services/
+- **XZARE Corporate Website & Project Intake:** https://xzare.pages.dev/
 - **Digital Products Storefront (9 Live Kits):** https://yousefcraft6.gumroad.com/
